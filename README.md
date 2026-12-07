@@ -1,4 +1,4 @@
-<h1 align="center">Olá, eu sou o Otávio 👋</h1>
+
 
 <p align="center">
   Developer Back-end | C# · ASP.NET Core · Java · Azure<br>
